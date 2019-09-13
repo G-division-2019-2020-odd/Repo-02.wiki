@@ -1,3 +1,7 @@
+# Problem definition:
+## 1.1The machine should be eco-friendly, easily Handled with safety, durable with usage, and must be cost effective, ## ## efficient with good design.
+## 1.2It should not produce much polluting wastes as byproduct and must be safe for use. A durable product which can pack ## an item within 1 minute at a time. Machine can store up to 50 plastic bags and should have battery backup of 90 ## ## ## minutes.
+## 1.3A semi-automatic machine which seals an item and wrap thermoplastic bag around it using heat, within 1minute per ## ## product. It must be safe and can also run without direct electricity i.e., using battery of backup 90 minutes. It can ## pack almost all products using around 50 plastic bags stored in tray or rolls.  A cost effective, efficient product ## ## which also have digital control and sensing system.
 
 
 # GATHERING PERTINENT INFORMATION
@@ -50,12 +54,20 @@ https://www.youtube.com/watch?v=FUCUqaBX9uE
 
 Articles related to plastic wrapping:
 Wikipedia; Packaging machinery
+
 https://en.wikipedia.org/wiki/Packaging_machinery
+
+
 Wikipedia; Shrink wrap
+
 https://en.wikipedia.org/wiki/Shrink_wrap
+
 The free dictionary; Encyclopedia
+
 https://encyclopedia2.thefreedictionary.com/Wrapping+Machine
+
 PPMA group of associations; Wrapping machines
+
 https://www.ppma.co.uk/ppma/machinery-finder/machinery-explained/wrapping-machines.html
 
 Table-1 Information collected through various sources:
