@@ -78,3 +78,15 @@ https://www.ppma.co.uk/ppma/machinery-finder/machinery-explained/wrapping-machin
 # Information of components present in a machine
 |Components|Principle of working|
 |----------|-----------------|
+|Spring |Simple harmonic motion|
+|Plastic roll bags|Thermoplastic will change shape due to heat|
+|Sealing machine|Heat can melt thermoplastic materials
+Rotatory switch|
+|Heaters|	
+|Silicone wire|Semi conduction| 
+|Heating sensors|Sensitivity of temperature similar as thermometer|
+|Timing controller|	
+|Temperature controller|
+|Motor 	Conversion of electrical energy to mechanical energy|
+|Limit switch|	
+|Battery|Electrochemistry|
