@@ -90,3 +90,5 @@ Rotatory switch|
 |Motor 	Conversion of electrical energy to mechanical energy|
 |Limit switch|	
 |Battery|Electrochemistry|
+
+# Springs
