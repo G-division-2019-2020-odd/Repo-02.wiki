@@ -7,3 +7,6 @@
 |Storage|Bag trays|wrap rolls|--|
 |Temperature controlling|Bimetallic strip|Digital controller|--|
 |Notification|Buzzer|Digital|LED|Bluetooth|
+
+#  FUNCTIONAL TREE 
+![functional tree](https://github.com/G-division-2019-2020-odd/Repo-02/blob/master/functional%20tree.png)
