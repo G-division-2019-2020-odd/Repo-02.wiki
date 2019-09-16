@@ -87,7 +87,7 @@ Rotatory switch|
 |Heating sensors|Sensitivity of temperature similar as thermometer|
 |Timing controller|	
 |Temperature controller|
-|Motor 	Conversion of electrical energy to mechanical energy|
+|Motor |	Conversion of electrical energy to mechanical energy|
 |Limit switch|	
 |Battery|Electrochemistry|
 
