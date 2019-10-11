@@ -16,3 +16,23 @@
 |Holding unit|Conveyor belt|Rotatory rollers|
 |Dispensing unit|
 
+# Conceptual designs
+## Design 1
+## Design 2
+## Design 3
+## Design 4
+
+IDENTIFIED AND PRIORITIZED OBJECTIVES:
+1.	ECO-FRIENDLY
+2.	SAFETY
+3.	ECONOMICAL
+4.	EFFICIENT
+
+Weightage for stated objectives:
+
+|OBJECTIVES|WEIGHTAGE|
+|----------|---------|
+|Eco-friendly|8|
+|Safety|7| 
+|Economical|6|
+|Efficient |5|
