@@ -14,7 +14,7 @@
 ||SPATIAL ARRANGEMENT|1|0|1|
 
 |Heating and Temperature controlling unit|Transfer|Storage and Holding unit|Wrapping unit|Notification and Dispensing unit|
-|----------------------------------------|--------|------------------------|-------------|--------------------|---------------|
+|----------------------------------------|--------|------------------------|-------------|------------------------------------|
 ||MATERIAL|0|1|1|
 ||DATA|1|1|1|
 ||ENERGY|1|1|1|
