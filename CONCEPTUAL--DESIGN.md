@@ -46,5 +46,12 @@ Weightage for stated objectives:
 |+Score|21|20|-|27|
 |-Score|5|6|-|6|
 |Total|16|14|-|21|
-
-
+The best concept selected is Design idea 4
+## Justification
+### Eco-friendly
+|Design No.|Score|Justification|
+|------|-----|-------------|
+|1|+|Because it doesn't produce much waste, as it uses plastic bags which can be reused|
+|2|+|Because it will also reduce amount of waste plastic and can be easily recycled|
+|3|Datum|--|
+|4|+|Because it uses bio-degradable plastic rolls which will not pollute nature|     
