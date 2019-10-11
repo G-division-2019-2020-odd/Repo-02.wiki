@@ -43,8 +43,8 @@ Weightage for stated objectives:
 |Safety|+|+|Datum|++|
 |Economical|+|-|Datum|-|
 |Efficient|-|+|Datum|+|
-|+|Score|21|20|-|27|
-|-|Score|5|6|-|6|
+|+Score|21|20|-|27|
+|-Score|5|6|-|6|
 |Total|16|14|-|21|
 
 
