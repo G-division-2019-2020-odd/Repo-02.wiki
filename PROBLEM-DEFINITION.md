@@ -50,8 +50,8 @@ In this changing world everything comes as a packed material. Even pen, pencil, 
 # Problem definition:
 1.1	The machine should be designed Eco-friendly, easily Handled with safety and must be cost effective, efficient.
 
-1.2	It should not produce much polluting wastes as byproduct and must be safe for use. A product which can pack an item within 1 minute at a time. Machine can store up to 50 plastic bags or rolls around items of maximum dimension 8*6*3* .
+1.2	It should not produce much polluting wastes as byproduct and must be safe for use. A product which can pack an item within 1 minute at a time. Machine can store up to 50 plastic bags or rolls around items of maximum dimension 8''6''3'' .
 
 
-1.3	An automatic machine which seals an item and wrap thermoplastic bag around it using heat, within 1minute per product. It must be safe and can pack all products within dimensions of 8*6*3* using around 50 plastic bags stored in tray or rolls.  A cost effective, efficient product which also have digital control and sensing system. The maximum size of machine should be 20*20*20*
+1.3	An automatic machine which seals an item and wrap thermoplastic bag around it using heat, within 1 minute per product. It must be safe and can pack all products within dimensions of 8''6''3'' using around 50 plastic bags stored in tray or rolls.  A cost effective, efficient product which also have digital control and sensing system. The maximum size of machine should be 20''20''20'' .
 
