@@ -24,7 +24,7 @@ From storage plastic wrap is passed to heating and wrapping. It will share its s
 ||SPATIAL ARRANGEMENT|0|1|1|
 
 Justification:
-after heating and wrapping item will move towards dispensing unit. it shares space with dispenser and wrapping unit. 
+After heating and wrapping item will move towards dispensing unit. It shares space with dispenser and wrapping unit. 
 
 |Wrapping unit|Transfer|Heating and Temperature controlling unit|Storage and Holding unit|Notification and Dispensing unit|
 |-------------|--------|----------------------------------------|-------------|-----------------------------------------------|
