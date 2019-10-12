@@ -83,3 +83,5 @@ The best concept selected is Design idea 4
 |4|+|Efficient, as at a time it can pack 4 items and is not time consumable| 
 
  ![design](https://github.com/G-division-2019-2020-odd/Repo-02/blob/master/Design_1.jpg)
+
+![design1](https://github.com/G-division-2019-2020-odd/Repo-02/blob/master/Design_2.jpg)
