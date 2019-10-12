@@ -18,9 +18,14 @@
 
 # Conceptual designs
 ## Design 1
+![design 1](https://github.com/G-division-2019-2020-odd/Repo-02/blob/master/Design_3.jpg)
 ## Design 2
+![design](https://github.com/G-division-2019-2020-odd/Repo-02/blob/master/Design_1.jpg)
 ## Design 3
+![design1](https://github.com/G-division-2019-2020-odd/Repo-02/blob/master/Design_2.jpg)
 ## Design 4
+
+![design 4](https://github.com/G-division-2019-2020-odd/Repo-02/blob/master/IMG_20190915_232541603.jpg)
 
 IDENTIFIED AND PRIORITIZED OBJECTIVES:
 1.	ECO-FRIENDLY
@@ -81,11 +86,4 @@ The best concept selected is Design idea 4
 |2|Efficiency is good, as it uses fast moving conveyor and non-sticky heat tunnel|
 |3|Datum|--|
 |4|+|Efficient, as at a time it can pack 4 items and is not time consumable| 
-# DESIGN 1
-![design 1](https://github.com/G-division-2019-2020-odd/Repo-02/blob/master/Design_3.jpg)
-# DESIGN  2
- ![design](https://github.com/G-division-2019-2020-odd/Repo-02/blob/master/Design_1.jpg)
-# DESIGN 3
-![design1](https://github.com/G-division-2019-2020-odd/Repo-02/blob/master/Design_2.jpg)
-# Design  4
-![design 4](https://github.com/G-division-2019-2020-odd/Repo-02/blob/master/IMG_20190915_232541603.jpg)
+
