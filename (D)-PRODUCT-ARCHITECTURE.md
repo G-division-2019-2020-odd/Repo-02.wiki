@@ -1,4 +1,5 @@
 # Clustering of subsystem
+![subsystem](https://github.com/G-division-2019-2020-odd/Repo-02/blob/master/subsystems.png)
 # Subsystems list
 1. Storage and Holding unit
 2. Heating and Temperature controlling unit
