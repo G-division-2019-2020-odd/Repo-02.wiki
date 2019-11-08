@@ -4,7 +4,8 @@
 
 ![](https://github.com/G-division-2019-2020-odd/Repo-02/blob/master/Storing%20and%20holding%20unit.png)
 
-##Bill of material
+## Bill of material
+
 |Sl. no.|Name of consumables|Specification|Quantity|
 |-------|-------------------|-------------|--------|
 |1|Clamp||4|
