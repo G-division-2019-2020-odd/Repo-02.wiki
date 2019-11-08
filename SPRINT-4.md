@@ -7,6 +7,6 @@
 |2|LED|All colours|5|
 |3|Aurduino|Mega2560|1|
 |4|Jumper wires|All type|25|
-|5|D.C|Adopter||1|
+|5|D.C adopter|||1|
 |6|Relay||3|
 |7|Switch||1|
