@@ -1,7 +1,12 @@
 # NOTIFICATION AND DISPENSING UNIT
 ## BILL OF MATERIAL
-|SL NO|PART NAME|MATERIAL MADE UP OF|DESCRIPTION OF PART|QUANTITY|
-|--|--|--|--|--|
-|1|Wood|
-|2|LED BULB| DIODE|NOTIFICATION|2|
-|3|DISPENSING BOX |WOOD|DISPENSE|1|
+
+|Sl. no.|Name of consumable|Specification|Quantity|
+|-------|------------------|-------------|--------|
+|1|Wood|15''15''0.5''|3|
+|2|LED|All colours|5|
+|3|Aurduino|Mega2560|1|
+|4|Jumper wires|All type|25|
+|5|D.C|Adopter||1|
+|6|Relay||3|
+|7|Switch||1|
