@@ -7,3 +7,4 @@
 |2|Bimetallic strip||1|
 |3|Temperature controller|Digital|1|
 |4|Gears|Pinion|2|
+|5|Motor|D.C|1|
