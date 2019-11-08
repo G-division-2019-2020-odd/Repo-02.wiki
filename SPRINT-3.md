@@ -1,7 +1,10 @@
 # WRAPPING  UNIT
-|SL NO|PART NAME|MATERIAL MADE UP OF|DESCRIPTION ABOUT PART|QUANTITY|
-|-----|---------|----------------------|--------|-------|
-|1|PLASTIC ROLL|--|----|1|
-|2|CUTTER|--|--8 TEETH|3|
-|3|RACK|--|----|1|
-|4|PINION|--|--|1|
+
+|Sl. no.|Name of consumable|Specification|Quantity|
+|-------|------------------|-------------|--------|
+|1|Platic wrap|----|1|
+|2|Cutter|8 TEETH|3|
+|3|Rack|----|1|
+|4|Pinion|--|1|
+|5|Wood|15*15*0.5|5 planks|
+|6|Motor|D.C|1|
