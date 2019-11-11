@@ -11,3 +11,4 @@
 |5|Wood|15''15''0.5''|5 planks|
 |6|Motor|D.C|1|
 |7|Electric wires|Multi string|5m|
+
