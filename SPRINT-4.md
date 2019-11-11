@@ -10,3 +10,5 @@
 |5|D.C adopter||1|
 |6|Relay||3|
 |7|Switch||1|
+
+![kk](https://github.com/G-division-2019-2020-odd/Repo-02/blob/master/notification.png)
