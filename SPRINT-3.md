@@ -12,4 +12,4 @@
 |6|Motor|D.C|1|
 |7|Electric wires|Multi string|5m|
 
-![kk](![kk](![kk](https://github.com/G-division-2019-2020-odd/Repo-02/blob/master/temp%20con.png)))
+![kk](https://github.com/G-division-2019-2020-odd/Repo-02/blob/master/temp%20con.png)
