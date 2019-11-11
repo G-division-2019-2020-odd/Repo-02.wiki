@@ -9,4 +9,4 @@
 |4|Gears|Pinion|2|
 |5|Motor|D.C|1|
 
-![kk](https://github.com/G-division-2019-2020-odd/Repo-02/blob/master/temp%20con.png)
+![kk](https://github.com/G-division-2019-2020-odd/Repo-02/blob/master/wraping.png)
