@@ -11,4 +11,8 @@
 |6|Relay||3|
 |7|Switch||1|
 
+##  FLOW CHART
 ![kk](https://github.com/G-division-2019-2020-odd/Repo-02/blob/master/notification.png)
+
+## CIRCUIT DIAGRAM
+![CD](https://github.com/G-division-2019-2020-odd/Repo-02/blob/master/IMG_20191111_110135.jpg)
