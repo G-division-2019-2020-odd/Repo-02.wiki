@@ -24,3 +24,6 @@
 |21|D.C adopter||1|
 |22|Relay||3|
 |23|Switch||1|
+
+## CIRCUIT DIAGRAM
+![KK](https://github.com/G-division-2019-2020-odd/Repo-02/blob/master/IMG_20191111_094046.jpg) 
