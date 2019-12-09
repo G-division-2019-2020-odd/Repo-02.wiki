@@ -21,7 +21,7 @@
 |18|LED|All colours|5|
 |19|Aurduino|Mega2560|1|
 |20|Jumper wires|All type|25|
-|21|D.C adopter||1|
+|21|D.C adopter| 30 rpm and 10 rap|1|
 |22|Relay||3|
 |23|Switch||1|
 
