@@ -77,7 +77,7 @@ https://www.ppma.co.uk/ppma/machinery-finder/machinery-explained/wrapping-machin
 
 # Information of components present in a machine
 |Components|Principle of working|
-|----------|-----------------|
+|----------|--------------------|
 |Spring |Simple harmonic motion|
 |Plastic roll bags|Thermoplastic will change shape due to heat|
 |Sealing machine|Heat can melt thermoplastic materials
